@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/bt1',
+		name: 'BT1/20-01-2026',
+		icon: 'ShoppingCartOutlined',
+		component: './BT1',
+	},
 
 	// DANH MUC HE THONG
 	// {
