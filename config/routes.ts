@@ -54,6 +54,12 @@
 		icon: 'PlayCircleOutlined',
 		component: './TH02',
 	},
+	{
+		path: '/th02-bai2',
+		name: 'TH02: QL Ngân hàng Câu hỏi',
+		icon: 'DatabaseOutlined',
+		component: './TH02_Bai2',
+	},
 
 	// DANH MUC HE THONG
 	// {
