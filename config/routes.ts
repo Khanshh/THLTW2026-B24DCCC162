@@ -48,6 +48,12 @@
 		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		path: '/th02',
+		name: 'TH02: Oẳn Tù Tì',
+		icon: 'PlayCircleOutlined',
+		component: './TH02',
+	},
 
 	// DANH MUC HE THONG
 	// {
