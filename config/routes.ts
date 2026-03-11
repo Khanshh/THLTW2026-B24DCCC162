@@ -48,6 +48,12 @@
 		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		path: '/bt2',
+		name: 'BT2/27-01-2026',
+		icon: 'DropboxOutlined',
+		component: './BT2',
+	},
 
 	// DANH MUC HE THONG
 	// {
