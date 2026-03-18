@@ -60,6 +60,12 @@
 		icon: 'DatabaseOutlined',
 		component: './TH02_Bai2',
 	},
+	{
+		path: '/quan-ly-dat-lich',
+		name: 'Quản lý Đặt lịch',
+		icon: 'CalendarOutlined',
+		component: './QuanLyDatLich',
+	},
 
 	// DANH MUC HE THONG
 	// {
