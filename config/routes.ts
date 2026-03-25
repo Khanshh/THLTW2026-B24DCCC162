@@ -16,13 +16,11 @@
 		],
 	},
 
-	///////////////////////////////////
-	// DEFAULT MENU
+
 	{
 		path: '/dashboard',
 		name: 'Dashboard',
 		component: './TrangChu',
-		icon: 'HomeOutlined',
 	},
 	{
 		path: '/gioi-thieu',
@@ -34,34 +32,50 @@
 		path: '/random-user',
 		name: 'RandomUser',
 		component: './RandomUser',
-		icon: 'ArrowsAltOutlined',
 	},
 	{
 		path: '/todo-list',
 		name: 'TodoList',
-		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
 	{
 		path: '/bt1',
 		name: 'BT1/20-01-2026',
-		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		name: 'Quản Lý Văn Bằng',
+		path: '/quan-ly',
+		routes: [
+			{
+				name: 'Cấu Hình Biểu Mẫu',
+				path: 'bieu-mau',
+				component: './QuanLy/BieuMau',
+			},
+			{
+				name: 'Sổ Văn Bằng',
+				path: 'so-van-bang',
+				component: './QuanLy/SoVanBang',
+			},
+			{
+				name: 'Quyết Định Tốt Nghiệp',
+				path: 'quyet-dinh',
+				component: './QuanLy/QuyetDinh',
+			},
+			{
+				name: 'Cấp Văn Bằng',
+				path: 'van-bang',
+				component: './QuanLy/VanBang',
+			},
+		],
+	},
+	{
+		path: '/tra-cuu',
+		name: 'Tra Cứu Văn Bằng',
+		component: './TraCuu',
+	},
 
-	// DANH MUC HE THONG
-	// {
-	// 	name: 'DanhMuc',
-	// 	path: '/danh-muc',
-	// 	icon: 'copy',
-	// 	routes: [
-	// 		{
-	// 			name: 'ChucVu',
-	// 			path: 'chuc-vu',
-	// 			component: './DanhMuc/ChucVu',
-	// 		},
-	// 	],
-	// },
+
 
 	{
 		path: '/notification',
