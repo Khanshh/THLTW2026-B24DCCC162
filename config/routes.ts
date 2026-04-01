@@ -48,6 +48,30 @@
 		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		path: '/cau-lac-bo',
+		name: 'Quản lý CLB',
+		icon: 'TeamOutlined',
+		component: './CauLacBo',
+	},
+	{
+		path: '/don-dang-ky',
+		name: 'Đơn đăng ký',
+		icon: 'FileSearchOutlined',
+		component: './DonDangKy',
+	},
+	{
+		path: '/thanh-vien-clb',
+		name: 'Thành viên CLB',
+		icon: 'UserOutlined',
+		component: './ThanhVienCLB',
+	},
+	{
+		path: '/bao-cao-thong-ke',
+		name: 'Báo cáo thống kê',
+		icon: 'BarChartOutlined',
+		component: './BaoCaoThongKe',
+	},
 
 	// DANH MUC HE THONG
 	// {
