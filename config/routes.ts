@@ -48,6 +48,43 @@
 		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		path: '/kham-pha-diem-den',
+		name: 'Khám phá điểm đến',
+		icon: 'CompassOutlined',
+		component: './KhamPhaDiemDen',
+	},
+	{
+		path: '/tao-lich-trinh',
+		name: 'Tạo lịch trình',
+		icon: 'CalendarOutlined',
+		component: './TaoLichTrinh',
+	},
+	{
+		path: '/quan-ly-ngan-sach',
+		name: 'Quản lý ngân sách',
+		icon: 'DollarOutlined',
+		component: './QuanLyNganSach',
+	},
+
+	// ADMIN MENU
+	{
+		name: 'Admin - Quản lý',
+		path: '/admin',
+		icon: 'crown',
+		routes: [
+			{
+				name: 'Thống kê tổng quan',
+				path: 'thong-ke',
+				component: './Admin/ThongKe',
+			},
+			{
+				name: 'Quản lý điểm đến',
+				path: 'quan-ly-diem-den',
+				component: './Admin/QuanLyDiemDen',
+			},
+		],
+	},
 
 	// DANH MUC HE THONG
 	// {
