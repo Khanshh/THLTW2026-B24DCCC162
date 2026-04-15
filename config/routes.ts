@@ -48,9 +48,15 @@
 		icon: 'ShoppingCartOutlined',
 		component: './BT1',
 	},
+	{
+		path: '/quan-ly-don-hang',
+		name: 'Quản Lý Đơn Hàng',
+		icon: 'FileTextOutlined',
+		component: './QuanLyDonHang',
+	},
 
 	// DANH MUC HE THONG
-	// {
+	// {gioô
 	// 	name: 'DanhMuc',
 	// 	path: '/danh-muc',
 	// 	icon: 'copy',
