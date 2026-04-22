@@ -86,6 +86,41 @@
 		hideInMenu: true,
 	},
 	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'ReadOutlined',
+		component: './Blog',
+	},
+	{
+		path: '/blog/:id',
+		name: 'Chi tiết bài viết',
+		component: './Blog/Detail',
+		hideInMenu: true,
+	},
+	{
+		path: '/blog-about',
+		name: 'Tác giả',
+		icon: 'UserOutlined',
+		component: './Blog/About',
+	},
+	{
+		name: 'Quản lý Blog',
+		path: '/blog-admin',
+		icon: 'DatabaseOutlined',
+		routes: [
+			{
+				path: 'posts',
+				name: 'Bài viết',
+				component: './Blog/ManagePosts',
+			},
+			{
+				path: 'tags',
+				name: 'Tags',
+				component: './Blog/ManageTags',
+			},
+		],
+	},
+	{
 		path: '/',
 	},
 	{
