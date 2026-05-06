@@ -49,6 +49,29 @@
 		component: './BT1',
 	},
 
+	{
+		path: '/task-tracker',
+		name: 'Task Tracker',
+		icon: 'ProjectOutlined',
+		routes: [
+			{
+				path: '/task-tracker/dashboard',
+				name: 'Dashboard',
+				component: './TaskTracker/Dashboard',
+			},
+			{
+				path: '/task-tracker/kanban',
+				name: 'Kanban Board',
+				component: './TaskTracker/KanbanBoard',
+			},
+			{
+				path: '/task-tracker/list',
+				name: 'Task List',
+				component: './TaskTracker/TaskList',
+			},
+		],
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
